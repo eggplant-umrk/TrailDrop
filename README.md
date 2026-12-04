@@ -33,6 +33,8 @@ Render Web Service
         └── Google Routes API
 ```
 
+![TrailDrop の構成図](docs/portfolio/architecture.png)
+
 ## 構成
 
 | ディレクトリ | 役割 |
